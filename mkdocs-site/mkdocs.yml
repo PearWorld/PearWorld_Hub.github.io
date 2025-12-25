@@ -1,0 +1,5 @@
+site_name: PearWorld_Hub
+site_url: https://pearworld-hub.github.io
+site_author: PearWorld
+theme:
+  name: material #主题
